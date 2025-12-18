@@ -1,0 +1,13 @@
+{
+  "app": "my-fitpro",
+  "port": 3000,
+  "build": {
+    "location": "iran"
+  },
+  "disks": [
+    {
+      "name": "data",
+      "mountTo": "/app/C:\\Users\\Aryan\\Downloads\\fit-pro.ir\\backend\\data"
+    }
+  ]
+}
